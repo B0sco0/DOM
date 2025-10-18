@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOSCHINI ANDREA PROGETTO DOM</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // JS nell'header
+    document.addEventListener("DOMContentLoaded", () => {
+      const titolo = document.getElementById("titolo");
+      titolo.addEventListener("mouseover", () => titolo.style.color = "crimson");
+      titolo.addEventListener("mouseout", () => titolo.style.color = "black");
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <h1 id="titolo">Benvenuto nel mio sito DOM</h1>
+    <nav>
+      <button onclick="alert('Hai cliccato Home!')">Home</button>
+      <button onclick="alert('Hai cliccato Info!')">Info</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <p>Passa il mouse qui sotto:</p>
+        <div id="hoverBox">👋 Ciao!</div>
+      </article>
+
+      <form id="formContatto">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" />
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+        <button type="submit">Invia</button>
+      </form>
+
+      <ul id="lista">
+        <li ondblclick="alert('Hai cliccato due volte!')">Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <button id="cambiaTema">Cambia tema</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

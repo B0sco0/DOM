@@ -1,0 +1,15 @@
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+.dark-mode {
+  background-color: #222;
+  color: white;
+}
+
+#hoverBox {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  margin-top: 1rem;
+}
